@@ -1,4 +1,4 @@
-The Octopussy project started as a way of exploring the Octopus Smart Energy API with a particular focus on half-hour pricing for grid import and export  
+The Octopussy project started as a way of exploring the Octopus Smart Energy API with a particular focus on half-hour Agile pricing for grid import and export  
 
 While there are several graphical views available for the current unit pricing (such as https://agile.octopushome.net/dashboard ) what was required for my own use was to know the optimum time to start a task of a known duration (to achieve the lowest price).
 It was also desireable to check how much I would be saving compared to the standard fixed rate tariff, currently around 27p.
