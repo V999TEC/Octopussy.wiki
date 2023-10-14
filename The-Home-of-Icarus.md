@@ -70,3 +70,6 @@ Export & Import prices current & future:                                        
   8.17p  Sat Oct 14 10:30 pm   !  16.17p  *****************                           |     |     |     |     |     |     |     |     |     |22:30
 
 ```
+Or with ANSI colour:
+
+![](https://github.com/V999TEC/Octopussy/blob/main/assets/ColourImportExport.JPG)
