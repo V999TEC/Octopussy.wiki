@@ -97,6 +97,6 @@ Price data available between Sat Oct 21  4:00 pm and Sun Oct 22 10:30 pm
 		Sun 02:00	 1.62 p
 ```
 
-Here we see the worst time to start the bread maker using the same menu options as before would cost over 5p
-In fact overnight starting at 1:51 am is the cheapest at under 2p.
+Here we see the worst time to start the bread maker using the same menu options as before would cost over 5p  
+In fact overnight starting at 1:51 am is the cheapest at under 2p.  
 For convenience there is also a time suggested for devices that have a half-hour granularity on their timers. 
