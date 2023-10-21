@@ -82,7 +82,7 @@ Or with ANSI colour:
 Modify the my.properties file used with __Octopussy__ to add something like this:
 ```
 # Advanced: individual logs created by https://github.com/V999TEC/GivEnergyPlugs
-device1=BreadMaker5HourMenu4-2.log
+device1=BreadMaker4HourMenu3-2.log
 ```
 The log file has been created previously by project ___GivEnergyPlugs__
 
