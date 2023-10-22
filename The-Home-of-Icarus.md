@@ -93,8 +93,8 @@ Price data available between Sat Oct 21  4:00 pm and Sun Oct 22 10:30 pm
 
     BreadMaker4HourMenu3-2.log requires: 3 hours 59 mins 38 secs - Scanning pricing data between Sat 16:12 and Sun 19:00
 		Sun 14:51	 5.43 p
+                Sun 02:00	 1.62 p
 		Sun 01:51	 1.58 p
-		Sun 02:00	 1.62 p
 ```
 
 Here we see the worst time to start the bread maker using the same menu options as before would cost over 5p  
