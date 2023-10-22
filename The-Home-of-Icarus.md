@@ -84,7 +84,7 @@ Modify the my.properties file used with __Octopussy__ to add something like this
 # Advanced: individual logs created by https://github.com/V999TEC/GivEnergyPlugs
 device1=BreadMaker4HourMenu3-2.log
 ```
-The log file has been created previously by project ___GivEnergyPlugs__
+The log file has been created previously by project __GivEnergyPlugs__
 
 Example of output from the __Octopussy__ analysis indicates the cost of running (in this case) a Bread Maker again at some time in the future:
 
