@@ -82,7 +82,7 @@ Or with ANSI colour:
 Modify the my.properties file used with __Octopussy__ to add something like this:
 ```
 # Advanced: individual logs created by https://github.com/V999TEC/GivEnergyPlugs
-device1=BreadMaker4HourMenu3-2.log
+sample0=BreadMaker4HourMenu3-2.log
 ```
 The log file has been created previously by project __GivEnergyPlugs__
 
@@ -101,4 +101,20 @@ Here we see the worst time to start the bread maker using the same menu options 
 
 In fact overnight starting at 1:51 am is the cheapest at under 2p.  
 
-For convenience there is also a time suggested for devices that have a half-hour granularity on their timers. 
+For convenience there is also a time suggested for devices that have a half-hour granularity on their timers.
+
+The samples obtained from GivEnergyPlugs must be numbered incrementally from zero eg:
+```
+sample0=WashingMachine30C-1.log
+sample1=WashingMachine60C-1.log
+sample2=DishWasherAuto-1.log
+sample3=DishWasherAuto-2.log
+``` 
+
+It is also possible to average out multiple samples and do the cost assessment based on a group of samples.  
+Once again a zero index is used
+
+```
+group0=2,3
+```
+The above example causes DishWasherAuto-1.log and DishWasherAuto-2.log to be combined and averaged before the costs are assessed
