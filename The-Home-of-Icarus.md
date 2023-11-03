@@ -110,6 +110,7 @@ sample1=WashingMachine60C-1.log
 sample2=DishWasherAuto-1.log
 sample3=DishWasherAuto-2.log
 ``` 
+## Creating a composite from a series of samples from the same device being measured
 
 It is also possible to average out multiple samples and do the cost assessment based on a group of samples.  
 Once again a zero index is used
