@@ -117,4 +117,35 @@ Once again a zero index is used
 ```
 group0=2,3
 ```
-The above example causes DishWasherAuto-1.log and DishWasherAuto-2.log to be combined and averaged before the costs are assessed
+The above example causes DishWasherAuto-1.log and DishWasherAuto-2.log to be combined and averaged before the costs are assessed  
+The numbers following group0= are the sampleN index numbers, in this case sample2 & sample3   
+
+Whenever the group0=2,3 property key/value is used, a fresh log file will be created or replaced in the form Samples-2,3.log  
+The log file generated will represent a composite average of the supplied samples.  
+
+Once a composite log file has been created, there is no point in regenerating each time from the individual sample files  
+The recommendation is to rename the Samples-2,3.log to something more meaningful, such as DishWasher-2,3.log  
+Then modify the properties file to comment out the group0 key and the sampleN keys that made up the group  
+Finally add the composite log file as a new sample (in this case sample2=DishWasher-2,3.log )  
+
+```
+#group0=2,3
+sample0=WashingMachine30C-1.log
+sample1=WashingMachine60C-1.log
+#sample2=DishWasherAuto-1.log
+#sample3=DishWasherAuto-2.log
+sample2=DishWasher-2,3.log
+``` 
+
+By using the group mechanism to form a composite from many log files, a better estimate will be created to represent the energy usage of a device  
+This will permit a better prediction of the best time / lowest cost when scheduling the device to run again.
+
+## Anocdotal Observations
+
+The Dish Washer used in testing was a Bosche Serie|6 (WiFi connected) but was configured for hot fill raher than cold.  
+The reason was that due to a solar thermal system, hot water was often available cheaply and very cold water did not to be heated each time by electricity to reach the necessary temperature specified by the selcted programme cycle.
+The variation in the input water temeperature (maximum 60C) accounted for different energy usage measured by the SmartPlug for the same programme selection. The cycle time also varied, but not be much.  
+
+
+
+
