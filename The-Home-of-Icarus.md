@@ -142,13 +142,13 @@ sample2=DishWasher-2,3.log
 By using the group mechanism to form a composite from many log files, a better estimate will be created to represent the energy usage of a device  
 This will permit a better prediction of the best time / lowest cost when scheduling the device to run again.
 
-## Anecdotal Observations
+## Anecdotal Observations - Bosche Dish Washer
 
-The Dish Washer used in testing was a Bosche Serie|6 (WiFi connected) but was configured for hot fill raher than cold.  
-The reason was that due to a solar thermal system, hot water was often available cheaply and very cold water did not to be heated each time by electricity to reach the necessary temperature specified by the selected programme cycle.  
+The Dish Washer used in testing was a "Bosche Serie | 6" (which is WiFi connected) but was configured for hot fill rather than cold.  
+The reason was that was due to the home having a solar thermal system, hot water was often available cheaply and very cold water did not to be heated each time by electricity to reach the necessary temperature specified by the selected programme cycle.  
 The variation in the input water temeperature (maximum 60C) accounted for different energy usage measured by the SmartPlug for the same programme selection. The cycle time also varied, but not be much.
 
-Since the Dish Washer was WiFi connected the machine was never really "off" and was often in a standby state, consuming a small amount of power intermitently.  
+Since the Dish Washer was WiFi connected the machine was never really "off" and was generally in a standby state, consuming a small amount of power intermitently.  
 A further observation was that when the timer was set to delay the start of the wash cycle (such as running in the middle of the night) more energy than the default "standby" usage was consumed while the Dish Washer was waiting to start. 
 
 
