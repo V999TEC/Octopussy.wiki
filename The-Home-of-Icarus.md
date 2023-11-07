@@ -82,24 +82,24 @@ Or with ANSI colour:
 Modify the my.properties file used with __Octopussy__ to add something like this:
 ```
 # Advanced: individual logs created by https://github.com/V999TEC/GivEnergyPlugs
-sample0=BreadMaker4HourMenu3-2.log
+sample0=WashingMachine30C-1.log
 ```
 The log file has been created previously by project __GivEnergyPlugs__
 
-Example of output from the __Octopussy__ analysis indicates the cost of running (in this case) a Bread Maker again at some time in the future:
+Example of output from the __Octopussy__ analysis indicates the cost of running (in this case) a Washing Machine at some time in the future:
 
 ```
-Price data available between Sat Oct 21  4:00 pm and Sun Oct 22 10:30 pm
-
-    BreadMaker4HourMenu3-2.log requires: 3 hours 59 mins 38 secs - Scanning pricing data between Sat 16:12 and Sun 19:00
-		Sun 14:51	 5.43 p
-                Sun 02:00	 1.62 p
-		Sun 01:51	 1.58 p
+       WashingMachine30C-1.log : 1 hours 12 mins 39 secs &  0.453 kWhr consumed equivalent to 373.8 watts averaged over 4359 secs
+	Tue 16:30	18.22 p
+	Tue 10:30	 7.10 p
+	Tue 10:29	 7.10 p   --> 	16.72p / 15.46p / 16.36p / 16.32p 
+					   60s /  1800s /  1800s /   699s
+					 50.4w / 681.8w / 130.5w / 234.8w
 ```
 
-Here we see the worst time to start the bread maker using the same menu options as before would cost over 5p  
+Here we see the worst time to start the Washing Machine using the same menu options as before would cost over 18p  
 
-In fact overnight starting at 1:51 am is the cheapest at under 2p.  
+In fact starting at 10:29 am is the cheapest at 7.1p.  
 
 For convenience there is also a time suggested for devices that have a half-hour granularity on their timers.
 
