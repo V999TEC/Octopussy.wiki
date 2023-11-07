@@ -142,9 +142,9 @@ sample2=DishWasher-2,3.log
 By using the group mechanism to form a composite from many log files, a better estimate will be created to represent the energy usage of a device  
 This will permit a better prediction of the best time / lowest cost when scheduling the device to run again.
 
-## Anecdotal Observations - Bosche Dish Washer
+## Anecdotal Observations - Bosch Dish Washer
 
-The Dish Washer used in testing was a "Bosche Serie | 6" (which is WiFi connected) but was configured for hot fill rather than cold.  
+The Dish Washer used in testing was a "Bosch Serie | 6" (which is WiFi connected) but was configured for hot fill rather than cold.  
 The reason was that was due to the home having a solar thermal system, hot water was often available cheaply and very cold water did not to be heated each time by electricity to reach the necessary temperature specified by the selected programme cycle.  
 The variation in the input water temeperature (maximum 60C) accounted for different energy usage measured by the SmartPlug for the same programme selection. The cycle time also varied, but not be much.
 
