@@ -91,7 +91,6 @@ Example of output from the __Octopussy__ analysis indicates the cost of running 
 ```
        WashingMachine30C-1.log : 1 hours 12 mins 39 secs &  0.453 kWhr consumed equivalent to 373.8 watts averaged over 4359 secs
 	Tue 16:30	18.22 p
-	Tue 10:30	 7.10 p
 	Tue 10:29	 7.10 p   --> 	16.72p / 15.46p / 16.36p / 16.32p 
 					   60s /  1800s /  1800s /   699s
 					 50.4w / 681.8w / 130.5w / 234.8w
@@ -100,8 +99,6 @@ Example of output from the __Octopussy__ analysis indicates the cost of running 
 Here we see the worst time to start the Washing Machine using the same menu options as before would cost over 18p  
 
 In fact starting at 10:29 am is the cheapest at 7.1p.  
-
-For convenience there is also a time suggested for devices that have a half-hour granularity on their timers.
 
 The samples obtained from GivEnergyPlugs must be numbered incrementally from zero eg:
 ```
